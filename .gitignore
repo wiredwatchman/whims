@@ -1,0 +1,14 @@
+# Python and editor clutter
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test history files written by Card B at runtime
+whims0.dat
+whims1.dat
+
+# Local overrides with your own PIN or Wi-Fi password
+secrets.py
